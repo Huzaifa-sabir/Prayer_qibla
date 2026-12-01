@@ -76,4 +76,19 @@
     <string name="error_password_mismatch">Passwords do not match</string>
     <string name="error_invalid_credentials">Invalid email or password</string>
     <string name="error_email_exists">An account with this email already exists</string>
+
+    <!-- Menu Strings -->
+    <string name="menu_search">Search Duas</string>
+    <string name="menu_add_dua">Add Custom Dua</string>
+    <string name="menu_refresh">Refresh Data</string>
+    <string name="menu_toggle_bookmark">Toggle Bookmark</string>
+    <string name="menu_share">Share Dua</string>
+    <string name="menu_copy_arabic">Copy Arabic Text</string>
+    <string name="menu_delete">Delete from Database</string>
+
+    <!-- Tab Titles -->
+    <string name="tab_all">All Duas</string>
+    <string name="tab_morning">Morning &amp; Evening</string>
+    <string name="tab_prayer">Prayer &amp; Worship</string>
+    <string name="tab_favorites">Bookmarks</string>
 </resources>

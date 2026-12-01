@@ -53,6 +53,14 @@
             android:exported="false"
             android:name=".ProfileActivity" />
 
+        <activity
+            android:exported="false"
+            android:name=".QuranActivity" />
+
+        <activity
+            android:exported="false"
+            android:name=".CalendarActivity" />
+
     </application>
 
 </manifest>
